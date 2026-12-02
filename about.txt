@@ -1,0 +1,3 @@
+Project Name: Git Practical
+Student Name: Your Name
+Purpose: Learning Git and GitHub.
